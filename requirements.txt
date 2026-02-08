@@ -1,0 +1,10 @@
+pymupdf
+langchain
+langchain-community
+langchain_text_splitters
+python-dotenv
+langchain-openai
+faiss-cpu
+langchain_classic
+streamlit
+
